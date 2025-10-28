@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>POP Quote Generator</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>POP Quote Generator</h1>
+        <p class="subtitle">
+          Celebrate your Passing Out Parade — one line at a time 🎉
+        </p>
+      </header>
+
+      <!-- COUNTDOWN SECTION -->
+      <section class="countdown-box">
+        <h2>Countdown to POP 🎓</h2>
+        <div id="countdown" class="countdown">
+          <div><span id="days">0</span><small>Days</small></div>
+          <div><span id="hours">0</span><small>Hours</small></div>
+          <div><span id="minutes">0</span><small>Minutes</small></div>
+          <div><span id="seconds">0</span><small>Seconds</small></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <blockquote id="quote" class="quote">
+          <p>Loading inspirational POP quotes…</p>
+        </blockquote>
+
+        <div class="meta">
+          <span id="author" class="author">— NYSC</span>
+        </div>
+
+        <div class="controls">
+          <button id="newQuoteBtn" class="btn primary">
+            <i class="fa-solid fa-sync"></i>
+            New quote
+          </button>
+
+          <button id="copyBtn" class="btn icon" title="Copy">
+            <i class="fa-regular fa-copy"></i>
+          </button>
+
+          <button id="tweetBtn" class="btn icon" title="Tweet">
+            <i class="fa-brands fa-x-twitter"></i>
+          </button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <small>Made with ❤️ — Congrats on your POP!</small>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

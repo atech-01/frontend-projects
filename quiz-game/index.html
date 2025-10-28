@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<!-- {"event":"charge.success","data":{"id":5461713655,"domain":"live","status":"success","reference":"100004251024135431143772673658","amount":200000,"message":null,"gateway_response":"Approved","paid_at":"2025-10-24T13:54:38.000Z","created_at":"2025-10-24T13:54:38.000Z","channel":"dedicated_nuban","currency":"NGN","ip_address":null,"metadata":{"receiver_account_number":"9965159841","receiver_bank":"Paystack-Titan","receiver_account_type":null,"custom_fields":[{"display_name":"Receiver Account","variable_name":"receiver_account_number","value":"9965159841"},{"display_name":"Receiver Bank","variable_name":"receiver_bank","value":"Paystack-Titan"}]},"fees_breakdown":{"amount":"2000","formula":null,"type":"paystack"},"log":null,"fees":2000,"fees_split":null,"authorization":{"authorization_code":"AUTH_0pgq62sa4o","bin":"703XXX","last4":"X555","exp_month":"09","exp_year":"2025","channel":"dedicated_nuban","card_type":"transfer","bank":"OPay Digital Services Limited (OPay)","country_code":"NG","brand":"Managed Account","reusable":false,"signature":null,"account_name":null,"sender_country":"NG","sender_bank":"OPay Digital Services Limited (OPay)","sender_bank_account_number":"XXXXXX5555","sender_name":"IBRAHIM ABDULLAHI KASHI ENTERPRISE","narration":"Transfer from IBRAHIM ABDULLAHI KASHI ENTERPRISE","receiver_bank_account_number":"9965159841","receiver_bank":"Paystack-Titan"},"customer":{"id":230074280,"first_name":"Ibrahim","last_name":"Abdullah","email":"ibrahimabdullahikashi50@gmail.com","customer_code":"CUS_i0l9ywkxlx3uyws","phone":"08060585659","metadata":{},"risk_action":"default","international_format_phone":null},"plan":{},"subaccount":{},"split":{},"order_id":null,"paidAt":"2025-10-24T13:54:38.000Z","requested_amount":200000,"pos_transaction_data":null,"source":null}} -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="screen active" id="start-screen">
+        <h1>Quiz Time!</h1>
+        <p>Test your knowledge with these fun questions.</p>
+        <button id="start-btn">Start Quiz</button>
+      </div>
+
+      <div class="screen" id="quiz-screen">
+        <div class="quiz-header">
+          <h2 id="question-text">Question goes here</h2>
+          <div class="quiz-info">
+            <p>
+              Question <span id="current-question"></span> of
+              <span id="total-questions"></span>
+            </p>
+            <p>Score: <span id="score">0</span></p>
+          </div>
+        </div>
+
+        <div id="answers-container" class="answers-container"></div>
+        <div class="progress-bar">
+          <div id="progress" class="progress"></div>
+        </div>
+      </div>
+
+      <div id="result-screen" class="result screen">
+        <h1>Quiz Results</h1>
+        <div class="result-info">
+          <p>
+            You scored <span id="final-score">0</span> out of
+            <span id="max-score"></span>
+          </p>
+          <div id="result-message">Good Job!</div>
+        </div>
+        <button id="restart-btn">Restart Quiz</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
